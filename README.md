@@ -28,3 +28,5 @@ Support: support@vexoralisoftware.in
 OTP resend behavior: after a successful send, the Resend OTP button remains disabled for 30 seconds and shows a countdown. A new 30-second cooldown starts after each successful resend. Failed sends do not start a new cooldown.
 
 Policy text was tailored to the app code's visible features: Google sign-in, rewards/coins/gems, rewarded ads/LevelPlay, quizzes/daily activities, referrals, Super Offers with install/Usage Access verification, screenshots for offer review, push tokens, redemptions and support. Please ensure the final published policy also matches every SDK/provider and data flow enabled in the production build and Play Console Data safety form.
+
+Update (Dec 12, 2026): Added PubScale offerwall disclosures to privacy.html and terms.html, and a "Download App" link to the Google Play listing (com.techapp.brainpulse) on the app page, legal pages navigation and footer.

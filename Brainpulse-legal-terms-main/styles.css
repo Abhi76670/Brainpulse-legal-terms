@@ -48,3 +48,8 @@
 .app-page-heading h1{margin:0 0 4px;font-size:clamp(30px,5vw,42px)}
 .app-page-heading .app-icon-image{width:96px;height:96px;border-radius:18px;background:#fff}
 @media(max-width:650px){.app-page-heading .app-icon-image{width:82px;height:82px}}
+
+/* Download app button */
+.download-row{margin:0 0 18px}
+.download-btn{display:inline-block;padding:13px 20px;border-radius:12px;background:linear-gradient(135deg,#65d9ff,#8b7cff);color:#07101a;font-weight:800;font-size:15px}
+.download-btn:hover{text-decoration:none;opacity:.92}
